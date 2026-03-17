@@ -54,4 +54,4 @@ npx @davitotty/portmap
 
 ## License
 
-MIT
+Apache 2.0
